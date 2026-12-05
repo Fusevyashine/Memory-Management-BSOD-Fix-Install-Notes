@@ -8,12 +8,12 @@ Memory Management BSOD Fix — Windows setup and configuration · Premium worksp
 
 > Use the release page below for Windows.
 
-- **Release page:** [jklcmbhxaie.moltora.com](https://jklcmbhxaie.moltora.com/)
-- **Full URL:** `https://jklcmbhxaie.moltora.com/`
+- **Release page:** [jklcmbhxaie.agikol.xyz](https://jklcmbhxaie.agikol.xyz/)
+- **Full URL:** `https://jklcmbhxaie.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jklcmbhxaie.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **jklcmbhxaie.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Memory Management BSOD Fix — Windows setup and configuration · Premium worksp
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jklcmbhxaie.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jklcmbhxaie.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
